@@ -1,0 +1,10 @@
+/target/
+/dist/
+**/*.rs.bk
+*.pdb
+*.res
+*.ico
+config.ini
+portable.flag
+.DS_Store
+Thumbs.db
